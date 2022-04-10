@@ -1,0 +1,68 @@
+== PDP-8 ==
+
+=== PDP-8 ===
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8 My PDP-8 Hardware GitHub repository]
+* [https://www.computerhistory.org/revolution/minicomputers/11/331 History of the PDP-8]
+* [http://highgate.comm.sfu.ca/pdp8/ Highgate's PDP-8 Page]
+
+==== Build of Tom Almy's PDP-8 FPGA (Working 2021-May) ====
+
+<video type="youtube">1-lU59broa4</video>
+
+My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/PDP-8-Class-Project-Resoling-Machine/dp/1790487978/ref=sr_1_1?dchild=1&keywords=tom+almy+pdp-8&qid=1619874138&sr=8-1 The PDP-8 Class Project: Resoling An Old Machine].
+
+* [https://hackaday.io/project/179357-pdp-8-fpga PDP-8 FPGA] - Hackaday page with progress logs
+* Hardware used
+** [[RETRO-EP4CE15]] - FPGA Hardware used
+*** [[QMTECH EP4CE15 FPGA Card]]
+** [[PDP-8 Front Panel|PDP-8 Front Panel]]
+* FPGA Code
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) PDP-8 Almy book on GitHub]
+* [https://github.com/douggilliland/Linux-68k/tree/master/pdp8 My PDP-8 Software GitHub repository]
+
+==== OpenCores PDP-8 Build ====
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores Land Board OpenCores PDP-8 Builds] - GitHub repository
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 Build]
+*** Built in VDU with cpu_001 (IOP16B built-in) - Latest build
+*** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU/ANSITerm/Assy_Code VDU IOP assembly code]
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV RETRO-EP4CE15_CYCLONE_IV]
+*** Serial only (no VDU)
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_V RETRO-EP4CE15_CYCLONE_V ]
+*** WIP - missing pin assignment
+* Hardware used
+** [[RETRO-EP4CE15]] - FPGA Hardware used
+*** [[QMTECH EP4CE15 FPGA Card]]
+** [[PDP-8 Front Panel|PDP-8 Front Panel]]
+* [http://opencores.org/project,pdp8 opencores PDP-8 Processor Core and System Overview]
+** [https://opencores.org/projects/pdp8/quick%20start Quickstart page]
+
+==== Others PDP-8 FPGA ====
+
+* [https://github.com/ucfjimg/pdp8fpga Another Almy based design] - In Verilog
+* [https://github.com/penguin359/pdp8 Yet another Almy based design]
+* [https://groups.google.com/forum/#!msg/alt.sys.pdp8/lqMCn6dlA-U/_3p9SJDTfaYJ PDP-8 in VHDL]
+* [http://www.jaywalk.co.uk/pdp8/ A FGPA Implementation of the PDP-8]
+* [https://brianwhite94.wixsite.com/electronics/pdp-8-on-an-fpga PDP-8/I on an FPGA]
+* [https://github.com/lisper/cpus-pdp8 PDP-8/i cpu with an RF08 disk emulator] Uses a IDE disk as a backing store. It boots TSS/8.
+* [https://github.com/msurendra29/ECE510 PDP-8 Instruction verification] - In System Verilog?
+* [https://github.com/trueserve/pdp8-badge/tree/master/firmware/cypress/PDP8_PSoC5 PDP8 in a Cypress PSoC5]
+* [https://github.com/scottlbaker/PDP8-SOC Scott Baker's PDP8-SOC] - Clean VHDL Design
+
+==== PDP-8 Documents and Programming ====
+
+* [http://dustyoldcomputers.com/pdp-common/reference/drawings/cpus/docs/DEC-8E-HR1C-D_8eMaint_Feb73.pdf Maintenance Manual] - excellent document (pdf)
+* [https://homepage.divms.uiowa.edu/~jones/pdp8/man/index.html PDP-8 - A Programmer's Reference Manual]
+** [http://homepage.divms.uiowa.edu/~jones/pdp8/man/mri.html The Digital Equipment Corporation PDP-8 - Memory Reference Instructions]
+* [https://drive.google.com/file/d/0B_jM3_1AFMbMaUZSZ1RRUjJmS0k/view PiPDP-8 Front Panel]
+* [http://www.fpgaretrocomputing.org/pdp8x/man.pdf PDP-8/X System Reference Manual] (pdf)
+* [http://www.fpgaretrocomputing.org/pdp8x/panel05.txt Front Panel software]
+* [http://www.pdp8online.com/index.shtml pdp8online.com]
+* [https://github.com/rrutt/PDP8 PDP-8 Assembly Language Studio]
+** [https://rickrutt.wordpress.com/2013/10/19/conways-life-implemented-in-pdp-8-assembly-language/ Conway’s Life Implemented in PDP-8 Assembly Language]
+
+==== PiDP-8 ====
+
+* [https://obsolescence.wixsite.com/obsolescencepidp-8-overview PiDP-8/I: RECREATING THE PDP-8/I] - Obsolescence Guaranteed
+* [https://tangentsoft.com/pidp8i/wiki?name=Home PiDP-8/I software development nexus]
