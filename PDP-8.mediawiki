@@ -8,7 +8,7 @@
 
 ==== Build of Tom Almy's PDP-8 FPGA (Working 2021-May) ====
 
-<video type="youtube">1-lU59broa4</video>
+https://www.youtube.com/watch?v=1-lU59broa4
 
 My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/PDP-8-Class-Project-Resoling-Machine/dp/1790487978/ref=sr_1_1?dchild=1&keywords=tom+almy+pdp-8&qid=1619874138&sr=8-1 The PDP-8 Class Project: Resoling An Old Machine].
 
