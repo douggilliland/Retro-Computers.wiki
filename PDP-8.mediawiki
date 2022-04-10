@@ -23,6 +23,7 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 
 ==== OpenCores PDP-8 Build ====
 
+* [https://hackaday.io/project/180081-opencores-pdp-8-on-fpga Hackaday page with progress logs]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores Land Board OpenCores PDP-8 Builds] - GitHub repository
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 Build]
 *** Built in VDU with cpu_001 (IOP16B built-in) - Latest build
