@@ -14,9 +14,9 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 
 * [https://hackaday.io/project/179357-pdp-8-fpga PDP-8 FPGA] - Hackaday page with progress logs
 * Hardware used
-** [[RETRO-EP4CE15]] - FPGA Hardware used
-*** [[QMTECH EP4CE15 FPGA Card]]
-** [[PDP-8 Front Panel|PDP-8 Front Panel]]
+** [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] - FPGA Hardware used
+*** [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH EP4CE15 FPGA Card]
+** [http://land-boards.com/blwiki/index.php?title=PDP-8_Front_Panel PDP-8 Front Panel]
 * FPGA Code
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) PDP-8 Almy book on GitHub]
 * [https://github.com/douggilliland/Linux-68k/tree/master/pdp8 My PDP-8 Software GitHub repository]
@@ -33,9 +33,9 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_V RETRO-EP4CE15_CYCLONE_V ]
 *** WIP - missing pin assignment
 * Hardware used
-** [[RETRO-EP4CE15]] - FPGA Hardware used
-*** [[QMTECH EP4CE15 FPGA Card]]
-** [[PDP-8 Front Panel|PDP-8 Front Panel]]
+** [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] - FPGA Hardware used
+*** [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH EP4CE15 FPGA Card]
+** [http://land-boards.com/blwiki/index.php?title=PDP-8_Front_Panel PDP-8 Front Panel]
 * [http://opencores.org/project,pdp8 opencores PDP-8 Processor Core and System Overview]
 ** [https://opencores.org/projects/pdp8/quick%20start Quickstart page]
 
