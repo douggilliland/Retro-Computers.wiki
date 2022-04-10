@@ -1,5 +1,7 @@
 == PDP-8 ==
 
+<img src="http://land-boards.com/blwiki/images/3/35/PDP-8_P17546_cropped_720px.jpg"></img>
+
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8 My PDP-8 Hardware GitHub repository]
 * [https://www.computerhistory.org/revolution/minicomputers/11/331 History of the PDP-8]
 * [http://highgate.comm.sfu.ca/pdp8/ Highgate's PDP-8 Page]
