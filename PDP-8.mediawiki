@@ -1,12 +1,10 @@
 == PDP-8 ==
 
-=== PDP-8 ===
-
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8 My PDP-8 Hardware GitHub repository]
 * [https://www.computerhistory.org/revolution/minicomputers/11/331 History of the PDP-8]
 * [http://highgate.comm.sfu.ca/pdp8/ Highgate's PDP-8 Page]
 
-==== Build of Tom Almy's PDP-8 FPGA (Working 2021-May) ====
+=== Build of Tom Almy's PDP-8 FPGA (Working 2021-May) ===
 
 https://www.youtube.com/watch?v=1-lU59broa4
 
@@ -21,7 +19,7 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) PDP-8 Almy book on GitHub]
 * [https://github.com/douggilliland/Linux-68k/tree/master/pdp8 My PDP-8 Software GitHub repository]
 
-==== OpenCores PDP-8 Build ====
+=== OpenCores PDP-8 Build ===
 
 * [https://hackaday.io/project/180081-opencores-pdp-8-on-fpga Hackaday page with progress logs]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores Land Board OpenCores PDP-8 Builds] - GitHub repository
@@ -39,7 +37,7 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 * [http://opencores.org/project,pdp8 opencores PDP-8 Processor Core and System Overview]
 ** [https://opencores.org/projects/pdp8/quick%20start Quickstart page]
 
-==== Others PDP-8 FPGA ====
+=== Others PDP-8 FPGA ===
 
 * [https://github.com/ucfjimg/pdp8fpga Another Almy based design] - In Verilog
 * [https://github.com/penguin359/pdp8 Yet another Almy based design]
@@ -51,7 +49,7 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 * [https://github.com/trueserve/pdp8-badge/tree/master/firmware/cypress/PDP8_PSoC5 PDP8 in a Cypress PSoC5]
 * [https://github.com/scottlbaker/PDP8-SOC Scott Baker's PDP8-SOC] - Clean VHDL Design
 
-==== PDP-8 Documents and Programming ====
+=== PDP-8 Documents and Programming ===
 
 * [http://dustyoldcomputers.com/pdp-common/reference/drawings/cpus/docs/DEC-8E-HR1C-D_8eMaint_Feb73.pdf Maintenance Manual] - excellent document (pdf)
 * [https://homepage.divms.uiowa.edu/~jones/pdp8/man/index.html PDP-8 - A Programmer's Reference Manual]
@@ -63,7 +61,7 @@ My build is based on [https://almy.us/ Tom Almy]'s book [https://www.amazon.com/
 * [https://github.com/rrutt/PDP8 PDP-8 Assembly Language Studio]
 ** [https://rickrutt.wordpress.com/2013/10/19/conways-life-implemented-in-pdp-8-assembly-language/ Conway’s Life Implemented in PDP-8 Assembly Language]
 
-==== PiDP-8 ====
+=== PiDP-8 ===
 
 * [https://obsolescence.wixsite.com/obsolescencepidp-8-overview PiDP-8/I: RECREATING THE PDP-8/I] - Obsolescence Guaranteed
 * [https://tangentsoft.com/pidp8i/wiki?name=Home PiDP-8/I software development nexus]
