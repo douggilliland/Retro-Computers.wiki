@@ -28,7 +28,7 @@
 * PDP-8 Build
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8 PDP-8]
 * PDP-11 Build
-** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11 PDP-11]
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011 PDP-11]
 
 == Hardware - FPGA Cards ==
 
