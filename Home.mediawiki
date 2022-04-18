@@ -23,7 +23,7 @@
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 6809]
 ** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG 6800 MIKBUG]
 
-== 68000Builds ==
+== 68000 Builds ==
 
 * 68000 Builds
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TeeSide II 68000]
