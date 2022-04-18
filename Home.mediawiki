@@ -25,7 +25,6 @@
 
 == 68000 Builds ==
 
-* 68000 Builds
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TeeSide II 68000]
 ** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TG68_AMR AMR 68000]
 
