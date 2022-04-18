@@ -31,7 +31,8 @@
 
 == PDP-8 Builds ==
 
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8 PDP-8]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) PDP-8 Almy book Build]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores PDP-8 Open Cores Build]
 
 == PDP-11 Builds ==
 
