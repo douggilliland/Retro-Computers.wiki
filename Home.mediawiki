@@ -40,7 +40,7 @@
 
 = Hardware - FPGA Cards =
 
-* [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] - Cyclone IV or Cyclone V card
+* [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] - Cyclone IV, Cyclone V, or Cyclone 10 card
 ** Used with [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH EP4CE15 FPGA Card] or 
 ** Used with [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE55_FPGA_Card QMTECH EP4CE55 FPGA Card] or 
 ** Used with [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH 5CEFA2F23 FPGA Card] or
