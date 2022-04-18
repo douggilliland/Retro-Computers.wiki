@@ -10,7 +10,7 @@
 
 * These are our Retro-Computer files
 * Hope they are as much fun for you as they are for us
-* The [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computing Wiki page for these projects is here]
+* [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computing Wiki page for these projects]
 
 == Multi-Comp Builds ==
 
