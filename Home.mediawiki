@@ -28,7 +28,6 @@
 
 * [[Teeside 2 68000]]
 * [[TG68_AMR 68000]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TG68_AMR AMR 68000]
 
 == PDP-8 Builds ==
 
