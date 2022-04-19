@@ -6,7 +6,7 @@
 
 == Files ==
 
-[https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TS2 FPGA Build]
+* https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TS2 FPGA Build]
 
 == Linux Build Environment ==
 
