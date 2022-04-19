@@ -15,13 +15,14 @@
 == Multi-Comp Builds ==
 
 * [https://github.com/douggilliland/MultiComp/wiki Multi-Comp Builds]
-** [[OSI C1P/SuperBoard II/UK101 Builds (6502)]]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_Cyclone%20IV%20VGA%20Card/M6502_VGA OSI 6502]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/Z80-CPM-VGA-PS2-64KRAM Z80 CP/M]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/Multicomp-MPM Z80 Multicomp]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_EP4CE6/Z80_VGA_PS2_UART_16K Z80 NASCOM]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/MultiComp_6809_by_Neal_C-2019-04-08 6809]
-** [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/M6800_MIKBUG 6800 MIKBUG]
+** [https://github.com/douggilliland/MultiComp/wiki/OSI-SuperBoard-II--C1P-UK-101-Build OSI C1P/SuperBoard II/UK101 Builds (6502)]
+** [https://github.com/douggilliland/MultiComp/wiki/OSI-6502-Builds OSI 6502]
+** [https://github.com/douggilliland/MultiComp/wiki/Z80-CP-M-builds Z80 CP/M]
+** [https://github.com/douggilliland/MultiComp/wiki/Z80-Multi-OS-builds Z80 Multicomp]
+** [https://github.com/douggilliland/MultiComp/wiki/Z80-NASCOM-BASIC-builds Z80 NASCOM]
+** [https://github.com/douggilliland/MultiComp/wiki/6809-Multi-OS-Builds 6809 Multiple OS]
+** [https://github.com/douggilliland/MultiComp/wiki/6809-BASIC-Builds 6809 BASIC]
+** [https://github.com/douggilliland/MultiComp/wiki/6800-MIKBUG-Builds 6800 MIKBUG]
 
 == 68000 Builds ==
 
