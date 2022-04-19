@@ -35,6 +35,7 @@
 
 == PDP-11 Builds ==
 
+* [[PDP-11 OpenCores Build]]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011 PDP-11 OpenCores Build]
 
 = Hardware - FPGA Cards =
