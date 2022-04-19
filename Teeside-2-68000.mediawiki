@@ -36,3 +36,116 @@
 ** p 26 is the docs for srec_cat
 * [http://tigcc.ticalc.org/doc/gnuasm.html The GNU Assembler]
 * [https://jefftranter.blogspot.com/2016/11/building-68000-single-board-computer.html Jeff Tranter's TS2 BLOG]
+
+=== TeeSide 2 design with Multicomp parts ===
+
+* [https://hackaday.io/project/173678-retro-68000-cpu-in-an-fpga Hackaday Project page]
+* Built-on Video Display Unit (VDU)
+** Color attributes
+** XGA 80x25 [https://web.archive.org/web/20180221064620/http://searle.hostei.com/grant/Multicomp/index.html#ANSICodes ANSI character display]
+** Extended (256) character set
+* ROM
+* PS/2 keyboard
+* 32KB SRAM
+* 16KB ROM
+
+==== TeeSide 2 Memory Map ====
+
+* 0x000000 - 0x000007 = ROM Vectors (16-bits)
+* 0x000008 - 0x007FFF = SRAM (16-bits)
+* 0x008000 - 0x00BFFF = ROM (16-bits)
+* 0x01004x - VDU base (A0 = 0) (8-bits)
+* 0x01004x - ACIA base (A0 = 1) (8-bits)
+
+==== TeeSide 2 Monitor ROMs ====
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/ReferenceDesigns/TS2_JeffTranter/monitor/TSBUG2 TSBUG2 Monitor]
+** [https://github.com/douggilliland/Retro-Computers/blob/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/ReferenceDesigns/TS2_JeffTranter/monitor/TSBUG2/commands.txt TS2BUG Commands List]
+** 2KB organized as 1Kx16
+** Zero Wait-states
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/tutor TUTOR Monitor]
+** 16KB organized as 8Kx16
+** Zero Wait-states
+** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2/tutor TUTOR Monitor]
+
+==== TeeSide 2 Build on RETRO-EP4CE15 Running TS2 Monitor ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/TS2_68000 68000 CPU in VHDL running on FPGA card]
+* Running on [[RETRO-EP4CE15]] card
+* [[QMTECH EP4CE15 FPGA Card]]
+
+==== TeeSide 2 Build on RETRO-EP4CE15 Running TUTOR Monitor ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15/TS2_68000_Tutor 68000 CPU running on RETRO-EP4CE15 card]
+* Running on [[RETRO-EP4CE15]] card
+* [[QMTECH EP4CE15 FPGA Card]]
+
+==== TeeSide 2 Build on Cyclone V Running TS2 Monitor ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V/TS2_68000 68000 running on Cyclone V card]
+* Running on [[RETRO-EP4CE15]] card
+* [[QM Tech Cyclone V FPGA Board]]
+
+==== TeeSide 2 Build on Cyclone V in Box Running TS2 Monitor ====
+
+* [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4CE15_Cyclone_V_InBox/TS2_68000 68000 running on Cyclone V card] in box
+* Running on [[RETRO-EP4CE15]] card
+* [[QM Tech Cyclone V FPGA Board]]
+
+==== TeeSide 2 Software ====
+
+===== TeeSide 2 BASIC =====
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/ehbasic Lee Davidson's Enhanced BASIC]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA/TinyBASIC68 TinyBASIC68] - Gordon Brandly's Tiny BASIC v1.0
+** Copy/paste S1/S9 records from [https://github.com/douggilliland/Retro-Computers/blob/master/68000/MECB/tbi68k12/TBI68K.HEX TBI68K.HEX] into ACIA port
+** JUMP 0900 to run
+** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/MECB/tbi68k12 Tiny Basic] from MECB
+** Includes LOAD and SAVE from/to the Serial port
+*** Type LOAD on VDU port
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/BASIC MANDLEBRT.BAS]
+
+===== TeeSide 2 C Compiler =====
+
+<video type="youtube">Fyjiv5ZqpRY</video>
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/GCC_m68k-elf-toolchain GCC_m68k-elf-toolchain]
+** [https://github.com/douggilliland/Retro-Computers/blob/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/toolchain.txt GCC Toolchain]
+** [https://gnutoolchains.com/m68k-elf/ GCC m68k-elf page]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/SIERRA_Compiler SIERRA Compiler]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/c_example c_example]
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/SDCard SDCard] - Test SD Card reads
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/ExtRAMTest ExtRAMTest] - Test the 1MB External SRAM on the RETRO-EP4CE15 card
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/c_example c_example] - Code example
+* [https://sourceware.org/binutils/docs/binutils/objcopy.html objcopy docs]
+* [https://github.com/douggilliland/Retro-Computers/blob/master/PC%20Tools/srecord/srecord-1.64.pdf srecord docs]
+** p 26 is the docs for srec_cat
+
+===== TeeSide 2 Assembly =====
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/vasm vasm]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/as68k as68k]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/Easy68K Easy68K]
+* [http://tigcc.ticalc.org/doc/gnuasm.html The GNU Assembler]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/testser testser]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/68000_Assembly_Code/FizzBuzz FizzBuzz assembly code]
+
+===== TeeSide 2 Operating Systems =====
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/CPM-68k CPM-68k]
+** [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Docs/CPM-68K CPM-68k docs]
+** [https://github.com/dwildie/cpm-68k cpm-68k]
+
+===== TeeSide 2 FORTH =====
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/FORTH Portable FORTH]
+
+==== TeeSide 2 Links ====
+
+* [https://jefftranter.blogspot.com/2016/12/building-68000-single-board-computer.html Jeff Tranter's build] (BLOG) - TS2 build
+** [https://github.com/jefftranter/68000/tree/master/testprog Test Programs]
+** [https://github.com/jefftranter/68000/tree/master/monitor Monitor code]
+* [http://easy68k.com/paulrsm/mecb/mecbbyte.htm Educational Computer Board (MEX68KECB)]
+** TS2 compatible memory map
+** [http://www.easy68k.com/paulrsm/mecb/mecb.htm Motorola MC68000 Software]
+** [http://www.easy68k.com/paulrsm/index.html Motorola 680x0 Resources]
