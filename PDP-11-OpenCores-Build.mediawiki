@@ -6,6 +6,8 @@
 == pdp2011 ==
 
 * PDP-11 in an FPGA
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/PDP_11_45_Front_Panel PDP-11/45 with Front Panel]
+** [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/PDP_11_70_Front_Panel PDP-11/70 with Front Panel]
 
 == FPGA Build ==
 
