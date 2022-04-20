@@ -27,7 +27,6 @@
 * [[6502 Software Development]]
 * [[Z80 Software Development]]
 * [[6809 Software Development]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6809 6809 Software]
 * [[6800 Software Development]]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800 6800 Software]
 
