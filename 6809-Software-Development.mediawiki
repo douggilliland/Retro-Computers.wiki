@@ -1,1 +1,15 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809 6809 Software]
+
+= Books =
+
+* [https://archive.org/details/bitsavers_motorolada_3224333 6809 Datasheet]
+* [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 softwareDynamics 6800/6809 Assembler V1.4 Jun83]
+* [https://archive.org/details/tsc-6809-mne-assem User Manual TSC 6809 Mnemonic Assembler]
+* [https://archive.org/details/programming68090000zaks Programming the 6809 by Zaks, Rodnay]
+* [https://archive.org/details/bitsavers_motorola68_13419254 M6809 Programmer's Manual Rev0 May83]
+* [https://archive.org/details/6809_Assembly_Language_Programming_by_Lance_Leventhal 6809 Assembly Language Programming by Lance Leventhal]
+* [https://archive.org/details/f77_20210524 User Manual TSC Fortran 77 for 6809]
+* [https://archive.org/details/bitsavers_softwareDyCompilerV1.4Apr83_6919927 Software Dynamics 6800/6809 BASIC Compiler V1.4 Apr83]
+* [https://archive.org/details/ASM09_6809_-6809_Interface_Program_in_Applesoft_BASIC ASM09 (6809)-6809 Interface Program in Applesoft BASIC]
+* [https://archive.org/details/mc6809cookbook00warr The MC6809 cookbook by Warren, Carl D]
+* [https://archive.org/details/bitsavers_gimixGimix_15217413 6809 Flex V4]
