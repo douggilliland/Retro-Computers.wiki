@@ -12,7 +12,7 @@ PetitFs is a File System for SD cards that is DOS format compatible.
 
 Low level disk I/O module is not included in this archive because the Petit FatFs module is only a generic file system layer and not depend on any specific storage device. You have to provide a low level disk I/O module that written to control your storage device.
 
-== Links =
+= Links =
 
 * [https://github.com/douggilliland/Retro-Computers/blob/master/6502/PetitFs/source/00readme.txt PetitFs Readme]
 * [https://ww1.microchip.com/downloads/en/Appnotes/Petit-Fat-File-System-00002799A.pdf AN2799 Using the Petit FAT File System Module with AVR]
