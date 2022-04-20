@@ -7,6 +7,7 @@
 = Files =
 
 * https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA TS2 FPGA Build]
+* [https://github.com/douggilliland/Linux-68k#TS2_Build Teeside 2 Software Development Tools]
 
 = TeeSide 2 design with Multicomp parts =
 
