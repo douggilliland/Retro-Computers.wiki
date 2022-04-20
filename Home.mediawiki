@@ -1,8 +1,6 @@
 = Our Retro-Computer designs =
 
-<a href="https://www.tindie.com/products/land_boards/retrocomputer-fpga-card-pcb-only/" >
-<img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo">
-</img></a> 
+<a href="https://www.tindie.com/stores/land_boards/"><img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo"></img></a> 
 
 <img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
 
