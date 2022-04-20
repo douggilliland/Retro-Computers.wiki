@@ -1,2 +1,3 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800 6800 Software]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/Mikbug MIKBUG Commands]
+* [https://archive.org/details/68microjournal 68 Micro Magazine]
