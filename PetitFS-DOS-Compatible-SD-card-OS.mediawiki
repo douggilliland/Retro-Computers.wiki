@@ -10,7 +10,11 @@ PetitFs is a File System for SD cards that is DOS format compatible.
   diskio.c   Skeleton of low level disk I/O module.
 </pre>
 
-Low level disk I/O module is not included in this archive because the Petit FatFs module is only a generic file system layer and not depend on any specific storage device. You have to provide a low level disk I/O module that written to control your storage device.
+= Low Level I/O =
+
+* Low level disk I/O module is not included in this archive
+* Petit FatFs module is only a generic file system layer and not depend on any specific storage device
+* You have to provide a low level disk I/O module that written to control your storage device
 
 = Links =
 
