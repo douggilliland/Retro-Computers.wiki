@@ -25,9 +25,7 @@
 == Multi-Comp Software Development Tools ==
 
 * [[6502 Software Development]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software]
 * [[Z80 Software Development]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/Z80 Z80 Software]
 * [[6809 Software Development]]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809 6809 Software]
 * [[6800 Software Development]]
