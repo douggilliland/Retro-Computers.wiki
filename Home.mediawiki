@@ -28,7 +28,6 @@
 * [[Z80 Software Development]]
 * [[6809 Software Development]]
 * [[6800 Software Development]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6800 6800 Software]
 
 == 68000 Builds ==
 
