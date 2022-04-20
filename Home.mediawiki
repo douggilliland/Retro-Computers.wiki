@@ -8,8 +8,6 @@
 * Hope they are as much fun for you as they are for us
 * [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computing Wiki page for these projects]
 
-= Multi-Comp Builds =
-
 = 6502 Builds =
 
 * [https://github.com/douggilliland/MultiComp/wiki Multi-Comp Builds]
