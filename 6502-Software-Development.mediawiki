@@ -5,6 +5,4 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Jeff_Tranter Jeff Tranter's collection of 6502 Tools]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/ONeill-TinyBASIC Bill O'Neill's TinyBASIC]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/OSI Ohio Scientific Collection]
-* [https://github.com/douggilliland/Retro-Computers/blob/master/6502/PetitFs/source/00readme.txt PetitFs] - File System
-** [https://ww1.microchip.com/downloads/en/Appnotes/Petit-Fat-File-System-00002799A.pdf AN2799 Using the Petit FAT File System Module with AVR]
-** [http://elm-chan.org/fsw/ff/pf/appnote.html Petit FatFs Module Application Note]
+* [[PetitFS DOS Compatible SD card OS]]
