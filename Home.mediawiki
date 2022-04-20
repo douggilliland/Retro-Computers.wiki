@@ -1,10 +1,8 @@
-= Our Retro-Computer designs =
+= land-boards Retro-Computers =
 
 <a href="https://www.tindie.com/stores/land_boards/"><img src="http://land-boards.com/blwiki/images/5/51/Tindie-mediums.png" alt="Tindie Logo"></img></a> 
 
 <img src="http://land-boards.com/blwiki/images/8/8f/RETRO-EP4CE15-REV4-BLACK-P1464-720PX.jpg"></img>
-
-= land-boards Retro-Computers =
 
 * These are our Retro-Computer files
 * Hope they are as much fun for you as they are for us
