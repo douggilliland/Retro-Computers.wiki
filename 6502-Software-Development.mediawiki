@@ -1,1 +1,8 @@
-[https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software development]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software development]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Books 6502 Books]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/CC65 CC65 C Compiler Toolchain]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/DOS65 DOS65] - a operating system for 6502 cpu based systems
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Jeff_Tranter Jeff Tranter's collection of 6502 Tools]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/ONeill-TinyBASIC Bill O'Neill's TinyBASIC]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/OSI Ohio Scientific Collection]
+* [https://github.com/douggilliland/Retro-Computers/blob/master/6502/PetitFs/source/00readme.txt PetitFs] - File System
