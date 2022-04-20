@@ -8,7 +8,7 @@
 * Hope they are as much fun for you as they are for us
 * [http://land-boards.com/blwiki/index.php?title=RetroComputers Land Boards Retro-Computing Wiki page for these projects]
 
-== Multi-Comp Builds ==
+= Multi-Comp Builds =
 
 * [https://github.com/douggilliland/MultiComp/wiki Multi-Comp Builds]
 ** [https://github.com/douggilliland/MultiComp/wiki/OSI-SuperBoard-II--C1P-UK-101-Build OSI C1P/SuperBoard II/UK101 Builds (6502)]
@@ -27,19 +27,19 @@
 * [[6809 Software Development]]
 * [[6800 Software Development]]
 
-== 68000 Builds ==
+= 68000 Builds =
 
 * [[Teeside 2 68000]]
 * [[TG68_AMR 68000]]
 * [https://github.com/douggilliland/Linux-68k/wiki#68000_Software_Development_Toolchain 68000 Software Development Toolchain]
 
-== PDP-8 Builds ==
+= PDP-8 Builds =
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) PDP-8 Almy book Build]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores PDP-8 OpenCores Build]
 * [https://github.com/douggilliland/Linux-68k/wiki#PDP8_Software_Development_Toolchain PDP-8 Software Development Toolchain]
 
-== PDP-11 Builds ==
+= PDP-11 Builds =
 
 * [[PDP-11 OpenCores Build]]
 * [https://github.com/douggilliland/Linux-68k/wiki#PDP11_Software_Development_Toolchain PDP-11 Software Development Toolchain]
