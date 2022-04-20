@@ -10,21 +10,29 @@
 
 = Multi-Comp Builds =
 
+= 6502 Builds =
+
 * [https://github.com/douggilliland/MultiComp/wiki Multi-Comp Builds]
-** [https://github.com/douggilliland/MultiComp/wiki/OSI-SuperBoard-II--C1P-UK-101-Build OSI C1P/SuperBoard II/UK101 Builds (6502)]
-** [https://github.com/douggilliland/MultiComp/wiki/OSI-6502-Builds OSI 6502]
-** [https://github.com/douggilliland/MultiComp/wiki/Z80-CP-M-builds Z80 CP/M]
-** [https://github.com/douggilliland/MultiComp/wiki/Z80-Multi-OS-builds Z80 Multicomp]
-** [https://github.com/douggilliland/MultiComp/wiki/Z80-NASCOM-BASIC-builds Z80 NASCOM]
-** [https://github.com/douggilliland/MultiComp/wiki/6809-Multi-OS-Builds 6809 Multiple OS]
-** [https://github.com/douggilliland/MultiComp/wiki/6809-BASIC-Builds 6809 BASIC]
-** [https://github.com/douggilliland/MultiComp/wiki/6800-MIKBUG-Builds 6800 MIKBUG]
-
-== Multi-Comp Software Development Tools ==
-
+* [https://github.com/douggilliland/MultiComp/wiki/OSI-SuperBoard-II--C1P-UK-101-Build OSI C1P/SuperBoard II/UK101 Builds (6502)]
+* [https://github.com/douggilliland/MultiComp/wiki/OSI-6502-Builds OSI 6502]
 * [[6502 Software Development]]
+
+= Z80 Builds =
+
+* [https://github.com/douggilliland/MultiComp/wiki/Z80-CP-M-builds Z80 CP/M]
+* [https://github.com/douggilliland/MultiComp/wiki/Z80-Multi-OS-builds Z80 Multicomp]
+* [https://github.com/douggilliland/MultiComp/wiki/Z80-NASCOM-BASIC-builds Z80 NASCOM]
 * [[Z80 Software Development]]
+
+= 6502 Builds =
+
+* [https://github.com/douggilliland/MultiComp/wiki/6809-Multi-OS-Builds 6809 Multiple OS]
+* [https://github.com/douggilliland/MultiComp/wiki/6809-BASIC-Builds 6809 BASIC]
 * [[6809 Software Development]]
+
+= 6800 Builds =
+
+* [https://github.com/douggilliland/MultiComp/wiki/6800-MIKBUG-Builds 6800 MIKBUG]
 * [[6800 Software Development]]
 
 = 68000 Builds =
