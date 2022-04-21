@@ -63,6 +63,8 @@
 
 == SWTPC 6800 ==
 
+The SWTPC 6800 ROM and RAM was organized as follow: The MikBug chip (instant-on ROM BIOS) was 1024 bytes, of which 512 bytes were useable; MikBug let you write programs immediately in hex. The CPU board had a 2K bit RAM chip on it organized as 256 Bytes. The memory board included with the kit was 4K but it came with only 2K of RAM chips.
+
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/SWTPC SWTPC]
 ** [http://www.computercloset.org/SWTPC6800.htm SWTPC 6800]
 ** [http://www.retrotechnology.com/aux/swtp6800.html SWTP 6800 system]
