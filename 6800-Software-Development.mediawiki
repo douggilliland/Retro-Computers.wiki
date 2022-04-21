@@ -6,7 +6,7 @@
 ** [https://sites.google.com/site/gogleoops/mc6800-assembler MC6800 Assembler]
 * [https://archive.org/search.php?query=6800%20assembly%20language 6800 Assembly language books] Internet Archive
 * [https://www.youtube.com/watch?v=KPAOsWGT_xA SWTPC 6800 Resident Assembler MP-E] - (YouTube)
-* [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 softwareDynamics 6800 6809 Assembler V1.4 Jun83]
+* [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 Software Dynamics 6800 6809 Assembler V1.4 Jun83]
 * [https://archive.org/details/tsc-6800-mne-assem-sl-68-26 User Manual TSC 6800 Mnemonic Assembler SL68-26]
 * [https://archive.org/details/bitsavers_motorola68rammingReferenceManualM68PRMDNov76_6944968 Motorola M6800 Programming Reference Manual M68PRM(D) Nov76]
 * [https://github.com/douggilliland/Retro-Computers/blob/master/6800/DataSheet/Motorola_M6800_Programming_Reference_Manual_Nov76.pdf Motorola M6800 Programming Reference Manual Nov76]
