@@ -19,10 +19,10 @@
 
 = MIKBUG/SMITHBUG/Other Monitors for the 6800 =
 
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6800/Mikbug MIKBUG Commands]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp_On_RETRO-EP4/M6800_MIKBUG Muticomp M6800 MIKBUG]
 ** [http://www.retrotechnology.com/restore/smithbug.html Smithbug, MIKBUG 6800 ROM monitor]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/A68%206800%20Assembler_SMITHBUG_AT__F000 Assembler SMITHBUG at 0xF000]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6800/Mikbug MIKBUG Commands]
 * [http://www.nj7p.info/Computers/Software/Mon.html Monitors for the 6800]
 * [https://github.com/jhallen/exorsim?fbclid=IwAR23nphLBTPj53QJAMyqR6tWTPipiVp36xZdv178GqMVRrK_4vTeia6udsY EXORsim] - Motorola EXORciser Simulator
 
