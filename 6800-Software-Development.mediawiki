@@ -20,7 +20,7 @@
 
 = MIKBUG/SMITHBUG/Other Monitors for the 6800 =
 
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6800/Mikbug SMITHBUG Commands]
+* [https://github.com/douggilliland/Retro-Computers/blob/master/6800/Mikbug/README.mediawiki SMITHBUG Commands]
 * [https://github.com/douggilliland/MultiComp/tree/master/MultiComp%20(VHDL%20Template)/Components/ROMs/MIKBUG_6800 SMITHBUG 6800]
 ** [https://github.com/douggilliland/MultiComp/blob/master/MultiComp%20(VHDL%20Template)/Components/ROMs/MIKBUG_6800/DGG_MIKBUG_32KB.LST SMITHBUG 32KB listing]
 ** [https://github.com/douggilliland/MultiComp/blob/master/MultiComp%20(VHDL%20Template)/Components/ROMs/MIKBUG_6800/DGG_MIKBUG_60KB.LST SMITHBUG 60KB listing]
