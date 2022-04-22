@@ -51,7 +51,7 @@
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/assist09 assist09]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/mondeb https://github.com/douggilliland/Retro-Computers/tree/master/6809/exbasrom exbasrom]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6809/wozmon WOZMON ported to 6809
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6809/wozmon WOZMON ported to 6809]
 
 = Other 6809 Docs =
 
