@@ -11,7 +11,8 @@
 * [https://github.com/Arakula/A09 AS09 - 6800/6801/6809/6301/6309/68HC11 Assembler]
 * [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 softwareDynamics 6800/6809 Assembler V1.4 Jun83]
 * [https://archive.org/details/bitsavers_motorola68_13419254 M6809 Programmer's Manual Rev0 May83]
-* [https://archive.org/details/6809_Assembly_Language_Programming_by_Lance_Leventhal 6809 Assembly Language Programming by Lance Leventhal]
+* [https://archive.org/details/6809_Assembly_Language_Programming_by_Lance_Leventhal 6809 Assembly Language Programming by Lance Leventhal] archive.org
+* [https://www.maddes.net/m6809pm/sections.htm MC6809-MC6809E 8-Bit Microprocessor Programming Manual (M6809PM/AD) © Motorola Inc., 1981]
 * [https://archive.org/details/tsc-6809-mne-assem User Manual TSC 6809 Mnemonic Assembler]
 * [https://archive.org/details/programming68090000zaks Programming the 6809 by Zaks, Rodnay]
 
@@ -36,6 +37,7 @@
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/M6809_Forth ciforth]
 ** [https://home.hccnet.nl/a.w.m.van.der.horst/m6809forth.html ci6809 : a 6809 Forth docs]
+* [https://www.forth.com/starting-forth/ Starting FORTH] - First book of learning FORTH
 
 = 6809 FLEX Operating System =
 
@@ -56,7 +58,7 @@
 * [https://archive.org/details/bitsavers_gimixGimix_15217413 6809 Flex V4]
 
 = Hardware =
-
+6809 
 * [https://archive.org/details/bitsavers_motorolada_3224333 6809 Datasheet]
 * [https://archive.org/details/mc6809cookbook00warr The MC6809 cookbook by Warren, Carl D]
 
@@ -68,9 +70,6 @@
 
 = Other 6809 Docs =
 
-* [https://www.maddes.net/m6809pm/sections.htm MC6809-MC6809E 8-Bit Microprocessor Programming Manual (M6809PM/AD) © Motorola Inc., 1981]
-* [https://www.forth.com/starting-forth/ Starting FORTH] - First book of learning FORTH
-* [https://archive.org/details/6809_Assembly_Language_Programming_by_Lance_Leventhal 6809 Assembly Language Programming by Lance Leventhal] archive.org
 * [http://ccgi.dougrice.plus.com/cgi-bin/wiki.pl?My_Notes_On_6809 Upload ROMs without rebuilding]
 * [http://atjs.mbnet.fi/mc6809/index.html 6809 Emulation Page]
 * [https://obsolescence.wixsite.com/obsolescence/the-6x0x-boards N8VEM 6809 Board]
