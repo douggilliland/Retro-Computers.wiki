@@ -22,7 +22,7 @@
 * [http://www.flexusergroup.com/flexusergroup/pdfs/basic_um.pdf 6800/09 BASIC User's Manual 1979] - Technical Systems Consultants, Inc.
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/M6809_BASIC MICRO BASIC PLUS SOURCE]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/M6809_BASIC/ExBASIC ExBASIC for the Radio Shack Color Computer]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6809/tinybasic https://github.com/douggilliland/Retro-Computers/tree/master/6809/tinybasic]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6809/tinybasic TinyBasic]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/tscbasic TSC Micro BASIC PLUS]
 * [https://archive.org/details/bitsavers_softwareDyCompilerV1.4Apr83_6919927 Software Dynamics 6800/6809 BASIC Compiler V1.4 Apr83]
 * [https://archive.org/details/ASM09_6809_-6809_Interface_Program_in_Applesoft_BASIC ASM09 (6809)-6809 Interface Program in Applesoft BASIC]
