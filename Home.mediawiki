@@ -22,7 +22,7 @@
 * [https://github.com/douggilliland/MultiComp/wiki/Z80-NASCOM-BASIC-builds Z80 NASCOM]
 * [[Z80 Software Development]]
 
-= 6502 Builds =
+= 6809 Builds =
 
 * [https://github.com/douggilliland/MultiComp/wiki/6809-Multi-OS-Builds 6809 Multiple OS]
 * [https://github.com/douggilliland/MultiComp/wiki/6809-BASIC-Builds 6809 BASIC]
