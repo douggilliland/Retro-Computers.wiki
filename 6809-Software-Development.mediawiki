@@ -9,6 +9,11 @@
 * [https://home.hccnet.nl/a.w.m.van.der.horst/m6809.html ASSEMBLER as9 SALVAGED]
 * [http://6809.uk/ Motorola 6809 Emulator]
 * [https://github.com/Arakula/A09 AS09 - 6800/6801/6809/6301/6309/68HC11 Assembler]
+* [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 softwareDynamics 6800/6809 Assembler V1.4 Jun83]
+* [https://archive.org/details/bitsavers_motorola68_13419254 M6809 Programmer's Manual Rev0 May83]
+* [https://archive.org/details/6809_Assembly_Language_Programming_by_Lance_Leventhal 6809 Assembly Language Programming by Lance Leventhal]
+* [https://archive.org/details/tsc-6809-mne-assem User Manual TSC 6809 Mnemonic Assembler]
+* [https://archive.org/details/programming68090000zaks Programming the 6809 by Zaks, Rodnay]
 
 = 6809 BASIC =
 
@@ -18,6 +23,8 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/M6809_BASIC/ExBASIC ExBASIC for the Radio Shack Color Computer]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/tinybasic https://github.com/douggilliland/Retro-Computers/tree/master/6809/tinybasic]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6809/tscbasic TSC Micro BASIC PLUS]
+* [https://archive.org/details/bitsavers_softwareDyCompilerV1.4Apr83_6919927 Software Dynamics 6800/6809 BASIC Compiler V1.4 Apr83]
+* [https://archive.org/details/ASM09_6809_-6809_Interface_Program_in_Applesoft_BASIC ASM09 (6809)-6809 Interface Program in Applesoft BASIC]
 
 = 6809 C Compiler =
 
@@ -39,13 +46,19 @@
 * [https://www.simonwynn.com/flex FLEX Software Archive]
 * [https://github.com/douggilliland/Retro-Computers/blob/master/6809/Flex%20Explained.pdf Flex Explained]
 
+= 6809 FORTRAN =
+
+* [https://archive.org/details/f77_20210524 User Manual TSC Fortran 77 for 6809]
+
 = 6809 FUZIX Operating System =
 
 * [https://github.com/EtchedPixels/FUZIX FUZIX]
+* [https://archive.org/details/bitsavers_gimixGimix_15217413 6809 Flex V4]
 
 = Hardware =
 
 * [https://archive.org/details/bitsavers_motorolada_3224333 6809 Datasheet]
+* [https://archive.org/details/mc6809cookbook00warr The MC6809 cookbook by Warren, Carl D]
 
 = 6809 Monitors =
 
@@ -62,16 +75,3 @@
 * [http://atjs.mbnet.fi/mc6809/index.html 6809 Emulation Page]
 * [https://obsolescence.wixsite.com/obsolescence/the-6x0x-boards N8VEM 6809 Board]
 * [http://www.msarnoff.org/6809/ ultim809: homebrew 8-bit computer]
-
-= Books =
-
-* [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 softwareDynamics 6800/6809 Assembler V1.4 Jun83]
-* [https://archive.org/details/tsc-6809-mne-assem User Manual TSC 6809 Mnemonic Assembler]
-* [https://archive.org/details/programming68090000zaks Programming the 6809 by Zaks, Rodnay]
-* [https://archive.org/details/bitsavers_motorola68_13419254 M6809 Programmer's Manual Rev0 May83]
-* [https://archive.org/details/6809_Assembly_Language_Programming_by_Lance_Leventhal 6809 Assembly Language Programming by Lance Leventhal]
-* [https://archive.org/details/f77_20210524 User Manual TSC Fortran 77 for 6809]
-* [https://archive.org/details/bitsavers_softwareDyCompilerV1.4Apr83_6919927 Software Dynamics 6800/6809 BASIC Compiler V1.4 Apr83]
-* [https://archive.org/details/ASM09_6809_-6809_Interface_Program_in_Applesoft_BASIC ASM09 (6809)-6809 Interface Program in Applesoft BASIC]
-* [https://archive.org/details/mc6809cookbook00warr The MC6809 cookbook by Warren, Carl D]
-* [https://archive.org/details/bitsavers_gimixGimix_15217413 6809 Flex V4]
