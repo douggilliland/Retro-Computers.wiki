@@ -30,7 +30,7 @@
 * [https://archive.org/details/tsc-micro-basic-a User Manual TSC Micro BASIC Plus SL68-19]
 ** [http://www.vintagecomputer.net/browse_thread.cfm?id=416 TSC BASIC for SWTPc 6800]
 
-== BASIC Compiler ==
+== Software Dynamics BASIC Compiler ==
 
 * [https://archive.org/details/bitsavers_softwareDyCompilerV1.4Apr83_6919927 Software Dynamics 6800 6809 BASIC Compiler V1.4 Apr83]
 
