@@ -1,4 +1,4 @@
-= 6800 Assemblers =
+= 6800 Cross-Assemblers =
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/A68%206800%20Assembler AS68 Cross Assembler]
 ** [http://www.retrotechnology.com/restore/a68.html A68 6800 cross-assembler]
