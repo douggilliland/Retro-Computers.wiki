@@ -18,8 +18,13 @@
 
 = BASIC for the 6800 =
 
+== TINY BASIC ==
+
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/TinyBASIC/Pittman-TinyBASIC Pittman-TinyBASIC] - Working
 ** [https://github.com/douggilliland/Retro-Computers/blob/master/6800/TinyBASIC/Pittman-TinyBASIC/README.mediawiki Tom Pittman's TinyBASIC User Manual]
+
+== TSC BASIC ==
+
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/TSC%20BASIC TSC BASIC]
 ** [https://github.com/douggilliland/Retro-Computers/blob/master/6800/TSC%20BASIC/TSC_MicroBasic.pdf TSC MicroBasic Manual]
 ** [http://www.vintagecomputer.net/browse_thread.cfm?id=416 TSC BASIC for SWTPc 6800]
