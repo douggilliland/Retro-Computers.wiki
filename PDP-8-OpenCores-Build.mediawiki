@@ -1,6 +1,6 @@
 = Background =
 
-PDP-8 build that runs OS-8.
+PDP-8 builds that runs OS-8.
 
 * Details of this build on [https://hackaday.io/project/180081-opencores-pdp-8-on-fpga Hackaday page]
 * Reference design [https://opencores.org/projects/pdp8 PDP-8 from OpenCores]
