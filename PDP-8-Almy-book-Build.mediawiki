@@ -12,6 +12,14 @@ Please consider purchasing Tom's book. It's inexpensive ($7) and helpful.
 
 = Builds =
 
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy)/PDP8_VDU Build on EP4CE15 FPGA] - VDU, Front Panel, Serial I/O
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy)/PDP8_VDU_EP2CE5 Build on EP2C5 FPGA] - VDU, Serial I/O
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy)/PDP8_VDU_FrPnl Build on EP4CE15 FPGA] - VDU, Front Panel, Serial I/O
+
+= Hardware =
+
+
+
 = Assemble Code =
 
 * [https://github.com/douggilliland/Linux-68k/tree/master/pdp8 Code repo]
