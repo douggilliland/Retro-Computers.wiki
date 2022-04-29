@@ -14,10 +14,10 @@ Because the PDP-8 was relatively inexpensive and was available in various forms 
 
 = Builds =
 
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV PDP-8 on Cyclone IV] - with Front Panel
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 on Cyclone IV] - with built-in VDU
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_V PDP-8 on Cyclone V] - with Front Panel
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_TestFrontPanel PDP-8 on Cyclone IV] - with Front Panel and VDU
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV PDP-8 on Cyclone IV] - with Front Panel, Serial I/O
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 on Cyclone IV] - with Front Panel, VDU, Serial
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_V PDP-8 on Cyclone V] - with Front Panel, Serial
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_TestFrontPanel Front Panel Test code on Cyclone IV] - No PDP-8 core
 
 = Overview =
 
