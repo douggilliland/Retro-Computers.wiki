@@ -108,7 +108,9 @@ The Disk Controller is designed to 'front end' a Secure Digital disk chip which 
 
 = Status =
 
-The system passes all relevant diagnostics (MAINDECs) with the exception of the RK8E Disk Controller. The system boots OS/8 and runs all applications.
+The system passes all relevant diagnostics (MAINDECs) with the exception of the RK8E Disk Controller. 
+
+The system boots OS/8 and runs all applications.
 
 = Other Builds =
 
