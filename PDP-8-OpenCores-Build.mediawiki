@@ -8,7 +8,9 @@ PDP-8 build that runs OS-8.
 
 = Description =
 
-The PDP-8 was one of the earliest minicomputers and was in use from the mid 1960s into the 1980s. Because the PDP-8 was relatively inexpensive and was available in various forms for many years, the PDP-8 is remembered fondly by many programmers and engineers.
+The PDP-8 was one of the earliest minicomputers and was in use from the mid 1960s into the 1980s. 
+
+Because the PDP-8 was relatively inexpensive and was available in various forms for many years, the PDP-8 is remembered fondly by many programmers and engineers.
 
 = Builds =
 
