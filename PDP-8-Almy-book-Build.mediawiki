@@ -20,6 +20,7 @@ Please consider purchasing Tom's book. It's inexpensive ($7) and helpful.
 
 * [http://land-boards.com/blwiki/index.php?title=EP2C5-DB EP2C5-DB]
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15]
+* [http://land-boards.com/blwiki/index.php?title=PDP-8_Front_Panel PDP-8 Front Panel]
 
 = Assemble Code =
 
