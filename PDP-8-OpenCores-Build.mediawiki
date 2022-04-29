@@ -113,6 +113,19 @@ The system provides two serial interfaces.
 
 Some of my builds include an ANSI Terminal.
 
+Baud rates:
+
+<pre>
+uartBR1200   --! 1200 Baud
+uartBR2400   --! 2400 Baud
+uartBR4800   --! 4800 Baud
+uartBR9600   --! 9600 Baud
+uartBR19200  --! 19200 Baud
+uartBR38400  --! 38400 Baud
+uartBR57600  --! 57600 Baud
+uartBR115200 --! 115200 Baud
+</pre>
+
 * LS8E Printer Interface
 
 The LS8E device provides an interface to a serial printer. The device can provide hardware handshaking or XON/XOFF handshaking with the printer without software support.
