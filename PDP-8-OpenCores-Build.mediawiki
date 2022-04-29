@@ -126,7 +126,7 @@ uartBR57600  --! 57600 Baud
 uartBR115200 --! 115200 Baud
 </pre>
 
-* LS8E Printer Interface
+== LS8E Printer Interface ==
 
 The LS8E device provides an interface to a serial printer. The device can provide hardware handshaking or XON/XOFF handshaking with the printer without software support.
 
