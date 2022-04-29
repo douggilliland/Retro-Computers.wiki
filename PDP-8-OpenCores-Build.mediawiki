@@ -11,13 +11,14 @@ These PDP-8 builds run OS-8.
 * Details of this build on [https://hackaday.io/project/180081-opencores-pdp-8-on-fpga Hackaday page]
 * Reference design [https://opencores.org/projects/pdp8 PDP-8 from OpenCores]
 * Runs on [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card Cyclone IV], [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board CYCLONE V FPGA] cards on [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] board
+* [http://land-boards.com/blwiki/index.php?title=PDP-8_Front_Panel PDP-8 Front Panel]
 
 == Specific Builds ==
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV PDP-8 on Cyclone IV] - with Front Panel, Serial I/O
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 on Cyclone IV] - with Front Panel, VDU, Serial I/O
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_V PDP-8 on Cyclone V] - with Front Panel, Serial I/O
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_TestFrontPanel Front Panel Test code on Cyclone IV] - Not a PDP-8 core
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_TestFrontPanel Front Panel Test code on Cyclone IV] - Not a PDP-8 core, used to verify Front Panel Wiring
 
 = Overview =
 
