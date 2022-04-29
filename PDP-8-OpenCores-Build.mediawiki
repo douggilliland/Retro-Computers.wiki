@@ -111,7 +111,7 @@ All timing is generated from the on-board crystal oscillator
 
 The system provides two serial interfaces.
 
-Some of my builds include an ANSI Terminal.
+Some of my builds include an ANSI Terminal. Jumper J3-1/2 select Serial or VDU (Installed=Serial, Removed=VDU).
 
 === Serial Port Baud rates ===
 
