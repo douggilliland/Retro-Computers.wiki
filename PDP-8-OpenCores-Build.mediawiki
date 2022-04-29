@@ -1,18 +1,18 @@
 = Background =
 
-PDP-8 builds that runs OS-8.
+The PDP-8 was one of the earliest minicomputers and was in use from the mid 1960s into the 1980s. 
+
+Because the PDP-8 was relatively inexpensive and was available in various forms for many years, the PDP-8 is remembered fondly by many programmers and engineers.
+
+These PDP-8 builds run OS-8.
+
+= Builds =
 
 * Details of this build on [https://hackaday.io/project/180081-opencores-pdp-8-on-fpga Hackaday page]
 * Reference design [https://opencores.org/projects/pdp8 PDP-8 from OpenCores]
 * Runs on [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card Cyclone IV], [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board CYCLONE V FPGA] cards on [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] board
 
-= Description =
-
-The PDP-8 was one of the earliest minicomputers and was in use from the mid 1960s into the 1980s. 
-
-Because the PDP-8 was relatively inexpensive and was available in various forms for many years, the PDP-8 is remembered fondly by many programmers and engineers.
-
-= Builds =
+== Specific Builds ==
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV PDP-8 on Cyclone IV] - with Front Panel, Serial I/O
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 on Cyclone IV] - with Front Panel, VDU, Serial I/O
