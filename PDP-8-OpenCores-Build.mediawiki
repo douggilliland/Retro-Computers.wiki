@@ -10,7 +10,8 @@ PDP-8 build that runs OS-8.
 
 The PDP-8 was one of the earliest minicomputers and was in use from the mid 1960s into the 1980s. Because the PDP-8 was relatively inexpensive and was available in various forms for many years, the PDP-8 is remembered fondly by many programmers and engineers.
 
-Several builds:
+= Builds =
+
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV PDP-8 on Cyclone IV] - with Front Panel
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_IV_VDU PDP-8 on Cyclone IV] - with built-in VDU
 * [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores/RETRO-EP4CE15_CYCLONE_V PDP-8 on Cyclone V] - with Front Panel
