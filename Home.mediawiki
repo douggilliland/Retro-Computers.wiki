@@ -42,16 +42,8 @@
 
 = PDP-8 Builds =
 
-== PDP-8 Almy book Build ==
-
 * [[PDP-8 Almy book Build]]
-
-== PDP-8 OpenCores Build ==
-
 * [[PDP-8 OpenCores Build]]
-
-== PDP-8 Software Development ==
-
 * [https://github.com/douggilliland/Linux-68k/wiki/PDP-8-Software-Development-Toolchain PDP-8 Software Development Toolchain]
 
 = PDP-11 Builds =
