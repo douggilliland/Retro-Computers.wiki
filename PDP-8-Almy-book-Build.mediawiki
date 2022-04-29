@@ -1,8 +1,8 @@
 == PDP-8 from Tom Almy book ==
 
-This project is [https://hackaday.io/project/179357-pdp-8-fpga described here].
+This project is [https://hackaday.io/project/179357-pdp-8-fpga described here on Hackaday]. Please consider purchasing Tom's book. It's inexpensive ($7) and helpful.
 
-Please consider purchasing Tom's book. It's inexpensive ($7) and helpful.
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) Files are here].
 
 * [https://www.amazon.com/PDP-8-Class-Project-Resoling-Machine-ebook/dp/B07KY5RCJ7/ Amazon link]
 
