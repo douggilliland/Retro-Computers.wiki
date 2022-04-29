@@ -49,6 +49,22 @@ The CPU does not attempt to emulate the execution of any particular PDP-8 implem
 
 Just for fun, the CPU incorporates a single cycle multiplier and a single cycle barrel shifter (currently disabled).
 
+=== CPU Types ===
+
+<pre>
+subtype  swCPU_t    is std_logic_vector(0 to 3);
+    constant swPDP8     : swCPU_t := "0000";                    --! Straight Eight
+    constant swPDP8S    : swCPU_t := "0001";                    --! PDP-8/S
+    constant swPDP8I    : swCPU_t := "0010";                    --! PDP-8/I
+    constant swPDP8L    : swCPU_t := "0011";                    --! PDP-8/L
+    constant swPDP8E    : swCPU_t := "0100";                    --! PDP-8/E/F/M
+    constant swPDP8F    : swCPU_t := "0100";                    --! PDP-8/E/F/M
+    constant swPDP8M    : swCPU_t := "0100";                    --! PDP-8/E/F/M
+    constant swPDP8A    : swCPU_t := "0101";                    --! PDP-8/A
+    constant swHD6100   : swCPU_t := "0110";                    --! HD6100
+    constant swHD6120   : swCPU_t := "0111";                    --! HD6120
+</pre>
+
 == MS8C 32K-Word Memory ==
 
 The system includes 32K-Words of memory. Unlike normal RAM memory, the FPGA memory can be initialized at power-up. The memory is in this system initialized with the RK8E Bootstrap program at location 0023, the BIN Loader at location 7626 and the RIM Loader at 7756.
