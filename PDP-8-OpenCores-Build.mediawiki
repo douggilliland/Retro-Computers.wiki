@@ -113,7 +113,7 @@ The system provides two serial interfaces.
 
 Some of my builds include an ANSI Terminal.
 
-Baud rates:
+=== Serial Port Baud rates ===
 
 <pre>
 uartBR1200   --! 1200 Baud
