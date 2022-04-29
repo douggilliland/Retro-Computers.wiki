@@ -45,12 +45,10 @@
 == PDP-8 Almy book Build ==
 
 * [[PDP-8 Almy book Build]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) PDP-8 Almy book Build]
 
 == PDP-8 OpenCores Build ==
 
 * [[PDP-8 OpenCores Build]]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_OpenCores PDP-8 OpenCores Build]
 
 == PDP-8 Software Development ==
 
