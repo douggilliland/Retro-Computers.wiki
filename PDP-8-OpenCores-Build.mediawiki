@@ -4,7 +4,7 @@ PDP-8 build that runs OS-8.
 
 * Details of this build on [https://hackaday.io/project/180081-opencores-pdp-8-on-fpga Hackaday page]
 * Reference design [https://opencores.org/projects/pdp8 PDP-8 from OpenCores]
-* Ported Altera DE0-Nano to [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card Cyclone IV], [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board CYCLONE V FPGA] cards on [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] board
+* Runs on [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card Cyclone IV], [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board CYCLONE V FPGA] cards on [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] board
 
 = Description =
 
