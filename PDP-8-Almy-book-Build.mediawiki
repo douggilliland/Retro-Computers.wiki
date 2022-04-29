@@ -1,8 +1,6 @@
 = PDP-8 from Tom Almy book =
 
-This project is [https://hackaday.io/project/179357-pdp-8-fpga described here on Hackaday]. 
-
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) Files are here].
+This project is [https://hackaday.io/project/179357-pdp-8-fpga described here on Hackaday]. The project [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-8/PDP8_Book(Almy) files are here].
 
 Please consider purchasing Tom's book. It's inexpensive ($7) and helpful.
 
