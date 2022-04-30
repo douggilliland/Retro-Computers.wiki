@@ -44,7 +44,7 @@ Disks (SD card images)  that work with PDP2011 build
 = Hardware =
 
 * [http://land-boards.com/blwiki/index.php?title=PDP-11_ON_RETRO-EP4CE15 PDP-11 ON RETRO-EP4CE15 Wiki page]
-** Runs on [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] FPGA card
+** [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15 FPGA base card]
 ** [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QM Tech Cyclone V FPGA card]
 ** [http://land-boards.com/blwiki/index.php?title=LEDS-SWITCHES-2 Front Panel card]
 
