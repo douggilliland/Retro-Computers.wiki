@@ -5,7 +5,7 @@
 
 = pdp2011 =
 
-* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/PDP_11_45_Front_Panel PDP-11/45 with Front Panel]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/PDP-11/PDP2011/PDP_11_45_InBox/PDP11_45 PDP-11/45 in box]
 
 = FPGA Build =
 
