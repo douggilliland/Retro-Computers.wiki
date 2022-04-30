@@ -7,7 +7,10 @@
 
 * PDP-11 in an FPGA
 ** [[PDP-11/45 with Front_Panel]]
+** [[PDP-11/45 Stand-alone]] - Without Front Panel
+** [[PDP-11/45 in Box]] - In MultiComp box
 ** [[PDP-11/70 with Front_Panel]]
+** [[PDP-11/70 Stand-alone]] - Without Front Panel
 
 == FPGA Build ==
 
