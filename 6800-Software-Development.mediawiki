@@ -7,7 +7,8 @@
 
 == Assembly Language Programming ==
 
-* [http://www.8bit-era.cz/6800.html 6800 Instruction Set]
+* [http://www.8bit-era.cz/6800.html 6800 Instruction Set] - Very convenient reference
+* [https://www.techonthenet.com/ascii/chart.php#:~:text=ASCII%20Table%20ASCII%20%28which%20stands%20for%20American%20Standard,up%20of%20128%20symbols%20in%20the%20character%20set. ASCII Table]
 * [https://archive.org/search.php?query=6800%20assembly%20language 6800 Assembly language books] Internet Archive
 * [https://www.youtube.com/watch?v=KPAOsWGT_xA SWTPC 6800 Resident Assembler MP-E] - (YouTube)
 * [https://archive.org/details/bitsavers_softwareDyblerV1.4Jun83_4501681 Software Dynamics 6800 6809 Assembler V1.4 Jun83]
