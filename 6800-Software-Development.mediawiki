@@ -68,6 +68,7 @@
 * [https://www.forth.com/resources/forth-programming-language/ The Evolution of Forth]
 * [http://forth.org/OffeteStore/1010_SystemsGuideToFigForth.pdf Systems Guide to figForth] - C. H. Ting
 * [http://www.jimbrooks.org/archive/programming/forth/FIG-FORTH_internals.php FIG-FORTH internals]
+* [http://forth.org/fd/contents.html Forth Dimensions]
 * [https://archive.org/details/bitsavers_programma6_2200109 6800 FORTH]
 
 = Hardware =
