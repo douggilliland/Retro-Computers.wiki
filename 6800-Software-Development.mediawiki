@@ -19,6 +19,10 @@
 
 = BASIC for the 6800 =
 
+== Microsoft 8K BASIC ==
+
+* [https://www.corshamtech.com/tech-tips/basic-for-6800/ Microsoft 8K BASIC] - MITS build
+
 == TINY BASIC ==
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/TinyBASIC/Pittman-TinyBASIC Pittman-TinyBASIC] - Working
@@ -26,6 +30,7 @@
 
 == TSC BASIC ==
 
+* [https://www.corshamtech.com/tech-tips/basic-for-6800/ Micro BASIC Plus]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6800/TSC%20BASIC TSC BASIC]
 ** [https://github.com/douggilliland/Retro-Computers/blob/master/6800/TSC%20BASIC/TSC_MicroBasic.pdf TSC MicroBasic Manual]
 * [https://archive.org/details/tsc-micro-basic-a User Manual TSC Micro BASIC Plus SL68-19]
@@ -57,7 +62,12 @@
 * [https://archive.org/details/tsc-6800-txt-ed-sl-68-27 User Manual TSC 6800 Text Editor SL68-27]
 
 = FORTH for the 6800 =
-
+* [https://www.corshamtech.com/tech-tips/fig-forth-for-6800/ FIG-Forth for 6800] - Corsham Tech
+* [http://www.forth.org/fig-forth/fig-forth_6800.pdf Assembly listing]
+** [https://tinymicros.com/wiki/FIG_Forth Assembly listing] - Copyable
+* [https://www.forth.com/resources/forth-programming-language/ The Evolution of Forth]
+* [http://forth.org/OffeteStore/1010_SystemsGuideToFigForth.pdf Systems Guide to figForth] - C. H. Ting
+* [http://www.jimbrooks.org/archive/programming/forth/FIG-FORTH_internals.php FIG-FORTH internals]
 * [https://archive.org/details/bitsavers_programma6_2200109 6800 FORTH]
 
 = Hardware =
