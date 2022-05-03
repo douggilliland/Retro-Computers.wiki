@@ -1,10 +1,27 @@
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software Development GitHub repo]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Books 6502 Books]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/CC65 CC65 C Compiler Toolchain]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/DOS65 DOS65] - a operating system for 6502 cpu based systems
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Jeff_Tranter Jeff Tranter's collection of 6502 Tools]
+[https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software Development GitHub repo]
+
+= Assembly Language =
+
+= BASIC =
+
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/ONeill-TinyBASIC Bill O'Neill's TinyBASIC]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/OSI Ohio Scientific Collection]
-* [[PetitFS DOS Compatible SD card OS]]
 * [https://www.pagetable.com/?p=46 Create your own Version of Microsoft BASIC for 6502]
 ** [https://github.com/mist64/msbasic Microsoft BASIC for 6502 Source]
+
+= C Language =
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/CC65 CC65 C Compiler Toolchain]
+
+= Operating Systems =
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/DOS65 DOS65] - a operating system for 6502 cpu based systems
+* [[PetitFS DOS Compatible SD card OS]]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/OSI Ohio Scientific Collection]
+
+= Other Resources =
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Jeff_Tranter Jeff Tranter's collection of 6502 Tools]
+
+= Books =
+
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Books 6502 Books]
