@@ -18,7 +18,7 @@
 
 * [https://cc65.github.io/doc/ cc65 Documentation Overview]
 * [https://cc65.github.io/ CC65 C Compiler Toolchain] - Main site
-** [https://github.com/douggilliland/Retro-Computers/tree/master/6502/CC65 CC65 C Compiler Toolchain]
+** [https://github.com/douggilliland/Retro-Computers/tree/master/6502/CC65 CC65 C Compiler Toolchain] - Local copy
 
 = Operating Systems =
 
