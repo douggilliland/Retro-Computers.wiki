@@ -3,6 +3,7 @@
 = Assembly Language =
 
 * [http://www.6502.org/tutorials/65c02opcodes.html 65C02 Opcodes] by Bruce Clark
+* [http://www.6502.org/tutorials/65c816opcodes.html 65C816 Opcodes] by Bruce Clark
 
 = BASIC =
 
@@ -22,6 +23,7 @@
 
 = Other Resources =
 
+* [http://www.6502.org/ 6502.org/]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Jeff_Tranter Jeff Tranter's collection of 6502 Tools]
 
 = Books =
