@@ -1,4 +1,4 @@
-* [https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software development]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/6502 6502 Software Development GitHub repo]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Books 6502 Books]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/CC65 CC65 C Compiler Toolchain]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/DOS65 DOS65] - a operating system for 6502 cpu based systems
