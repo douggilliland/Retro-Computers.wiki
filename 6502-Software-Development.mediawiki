@@ -23,7 +23,7 @@
 
 = Other Resources =
 
-* [http://www.6502.org/ 6502.org/] - Very good resources
+* [http://www.6502.org/ 6502.org website] - Very good resources with lots of stuff
 * [http://www.6502.org/homebuilt Homebuilt Projects]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/Jeff_Tranter Jeff Tranter's collection of 6502 Tools]
 
