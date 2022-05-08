@@ -24,6 +24,7 @@
 
 * [https://github.com/douggilliland/Retro-Computers/tree/master/6502/DOS65 DOS65] - a operating system for 6502 cpu based systems
 * [[PetitFS DOS Compatible SD card OS]]
+* [http://elm-chan.org/fsw/ff/doc/appnote.html FAT File System]
 
 = Other Resources =
 
